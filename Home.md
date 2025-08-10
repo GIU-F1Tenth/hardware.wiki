@@ -1,4 +1,4 @@
-Hardware Repository Wiki
+# Hardware Repository Wiki
 
 Welcome to the **RoboRacer Hardware Wiki**!  
 This repository contains all hardware-related designs, documentation, and files for our RoboRacer vehicle.
